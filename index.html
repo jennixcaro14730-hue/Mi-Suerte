@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Te quiero aquí</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music" loop>
+  <source src="cancion/Mi%20Suerte.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hearts"></div>
+
+<div class="cover" id="cover">
+  <h1>Te quiero aquí</h1>
+  <p>Un libro sobre amar en presente</p>
+  <button onclick="startBook()">Comenzar</button>
+</div>
+
+<div class="book hidden" id="book">
+  <div id="page" class="page"></div>
+  <div class="counter" id="counter"></div>
+
+  <div class="buttons">
+    <button onclick="prevPage()">←</button>
+    <button onclick="nextPage()">→</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
